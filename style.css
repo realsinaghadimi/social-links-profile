@@ -1,0 +1,15 @@
+
+
+:root {
+    --green: hsl(75, 94%, 57%);
+    --white: hsl(0, 0%, 100%);
+    --gray-700: hsl(0, 0%, 20%);
+    --gray-800: hsl(0, 0%, 12%);
+    --gray-900: hsl(0, 0%, 8%);
+    --fs-400:.875rem;
+    --fw-reg:400;
+    --fw-semibold:600;
+    --fw-bold:700;
+    --ff-base:Inter,sans-serif;
+    
+}
