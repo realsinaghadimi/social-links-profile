@@ -83,6 +83,10 @@
         }
     }
 
+    .position{
+        color: hsl(0 0% 100% /.7);
+    }
+
     ul {
         display: grid;
         gap: 1rem;
