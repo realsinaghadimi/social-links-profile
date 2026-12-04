@@ -53,5 +53,18 @@
         background-color: var(--gray-900);
     }
 
-   
+    main {
+        display: grid;
+        justify-items: center;
+        gap: 1.25rem;
+        background-color: var(--gray-800);
+        color: var(--white);
+        max-width: 24rem;
+        padding: 3rem 2rem 2rem;
+        border-radius: .5rem;
+        margin-inline: 1rem;
+        text-align: center;
+    }
+
+    
 }
