@@ -96,7 +96,7 @@
             background-color: var(--gray-700);
             font-weight: var(--fw-semibold);
             border-radius: 0.25rem;
-            padding: .75rem;
+            padding: 0.75rem;
 
             &:hover {
                 cursor: pointer;
@@ -112,6 +112,20 @@
                 font: inherit;
                 color: inherit;
                 text-wrap: nowrap;
+
+                &:focus-visible {
+                    outline: 2px solid var(--green);
+                    outline-offset: 3px;
+                }
+
+                &:active {
+                    background-color: var(--white);
+                    color: var(--gray-900);
+                }
+
+                transition:
+                    background-color 200ms ease,
+                    color 200ms ease;
             }
         }
     }
