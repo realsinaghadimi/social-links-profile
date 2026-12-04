@@ -83,19 +83,20 @@
         }
     }
 
-    .position{
-        color: hsl(0 0% 100% /.7);
+    .position {
+        color: hsl(0 0% 100% / 0.7);
     }
 
     ul {
         display: grid;
         gap: 1rem;
+        width: 100%;
 
         li {
             background-color: var(--gray-700);
             font-weight: var(--fw-semibold);
-            padding: 0.75rem 7rem;
             border-radius: 0.25rem;
+            padding: .75rem;
 
             &:hover {
                 cursor: pointer;
@@ -103,7 +104,8 @@
                 color: var(--gray-800);
             }
 
-            button {
+            a {
+                text-decoration: none;
                 background: transparent;
                 border: none;
                 font: inherit;
@@ -111,4 +113,5 @@
                 text-wrap: nowrap;
             }
         }
+    }
 }
