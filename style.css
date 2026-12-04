@@ -22,6 +22,16 @@
         padding: 0;
     }
 
+    @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+            scroll-behavior: auto;
+            animation-duration: 0.01ms;
+            transition-duration: 0.01ms;
+        }
+    }
+
     ul {
         list-style: none;
     }
