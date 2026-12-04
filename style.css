@@ -66,5 +66,20 @@
         text-align: center;
     }
 
+    img {
+        border-radius: 50%;
+        width: 5rem;
+    }
+
+    h1 {
+        font-weight: var(--fw-bold);
+    }
     
+    .profile {
+        display: grid;
+        gap: .75rem;
+        p {
+            color: var(--green);
+        }
+    }
 }
